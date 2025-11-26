@@ -1,0 +1,19 @@
+.row {
+    border: 5px solid;
+    height: 400px;
+}
+.row *:nth-child(even){
+    background: #bbb;
+
+
+}
+.row *:nth-child(odd){
+    background: #888;  
+}
+.row *{
+    padding: 1rem;
+    font-size:20px;
+    font-weight: bold;
+    height: fit-content;
+
+}
